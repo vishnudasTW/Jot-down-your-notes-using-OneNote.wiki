@@ -1,5 +1,21 @@
 
+
+
+_____________________________________________________________________________________________________
+
+
+Read full article on LinkedIn. Click the link below:
+
+https://www.linkedin.com/pulse/jot-down-your-notes-using-onenote-vishnu-das-1e/?trackingId=9uMym363TciBNEU%2F5Vzc9Q%3D%3D
+
+
+____________________________________________________________________________________________________________
+
+
 ![image](https://user-images.githubusercontent.com/92569350/212089245-8c39fa7e-fe02-422d-9940-4ba1344e4a8d.png)
+
+
+
 
  # OneNote is a digital notebook application, where you can note your ideas, plans, quick sketches, voice, videos, and any other bit of information. 
 
