@@ -1,5 +1,5 @@
-
->  ### OneNote is a digital notebook application, where you can note your ideas, plans, quick sketches, voice, videos, and any other bit of information. Easily organize and categorize all your data in OneNote into notebooks, sections, and pages. OneNote uses the cloud storage. This lets you to switch your devices and carry your notes anywhere you go.
+ # OneNote
+>  OneNote is a digital notebook application, where you can note your ideas, plans, quick sketches, voice, videos, and any other bit of information. Easily organize and categorize all your data in OneNote into notebooks, sections, and pages. OneNote uses the cloud storage. This lets you to switch your devices and carry your notes anywhere you go.
 ***
  
 
