@@ -9,7 +9,7 @@
 
 # Organize your notes and information
 
-Use the prime features of OneNote, which is easy to use, navigate and organize. Store your notes by following the below structure:
+Use the prime features of OneNote, which are easy to use, navigate and organize. Store your notes by following the below structure:
 
 *  Notebooks 
 *  Sections 
